@@ -12,23 +12,23 @@ The objective is to uncover business insights related to product performance, cu
 
 ### Executive Dashboard
 
-![Executive Dashboard](images/executive_dashboard.png)
+![Executive Dashboard](images/Sales_dashboard.jpg)
 
 ### Product Analysis
 
-![Product Analysis](images/product_analysis.png)
+![Product Analysis](images/product_analysis.jpg)
 
 ### Customer Analysis
 
-![Customer Analysis](images/customer_analysis.png)
+![Customer Analysis](images/customer_analysis.jpg)
 
 ### Branch & City Analysis
 
-![Branch Analysis](images/branch_city_analysis.png)
+![Branch Analysis](images/branch_city_analysis.jpg)
 
 ### Time Analysis
 
-![Time Analysis](images/time_analysis.png)
+![Time Analysis](images/time_analysis.jpg)
 
 ---
 
