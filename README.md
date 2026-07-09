@@ -10,7 +10,7 @@ The objective is to uncover business insights related to product performance, cu
 
 ## 📊 Dashboard Preview
 
-### Executive Dashboard
+### Sales Dashboard
 
 ![Sales Dashboard](images/Sales_dashboard.jpg)
 
