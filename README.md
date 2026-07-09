@@ -12,7 +12,7 @@ The objective is to uncover business insights related to product performance, cu
 
 ### Executive Dashboard
 
-![Executive Dashboard](images/Sales_dashboard.jpg)
+![Sales Dashboard](images/Sales_dashboard.jpg)
 
 ### Product Analysis
 
